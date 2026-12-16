@@ -1,0 +1,47 @@
+% =========================================================================
+% Buku Proyek Akhir PENS -- dokumen utama (LaTeX)
+% Berdasarkan template https://github.com/alfiyansys/buku-thesis-pens-latex-template
+%
+% Opsi class:
+%   digital  (disarankan untuk review/PDF digital tanpa halaman kosong & pemisah)
+%   print    (untuk cetak buku lengkap dengan halaman pemisah & karton)
+% Kompilasi disarankan: XeLaTeX -> BibTeX -> XeLaTeX -> XeLaTeX
+% Di Overleaf: Menu -> Compiler -> XeLaTeX
+% =========================================================================
+\documentclass[digital]{pens-thesis}
+
+\input{config/metadata}
+\input{config/diagram-styles}
+
+\begin{document}
+
+% ---- Halaman judul -------------------------------------------------------
+\halamanjudul
+\halamanpengesahan
+
+% ---- Bagian awal (nomor halaman romawi) ----------------------------------
+\mulaiprakata
+\halamanorisinalitas
+\halamanpublikasi
+\input{frontmatter/kata-pengantar}
+\input{frontmatter/abstrak}
+\daftarisi
+\daftargambar
+\daftartabel
+
+% ---- Bagian inti (nomor halaman arab) ------------------------------------
+\mainmatter
+\input{chapters/bab1-pendahuluan}
+\input{chapters/bab2-kajian-pustaka}
+\input{chapters/bab3-desain-sistem}
+\input{chapters/bab4-eksperimen}
+\input{chapters/bab5-penutup}
+
+% ---- Bagian akhir --------------------------------------------------------
+\backmatter
+\daftarpustaka{references}
+\lampiran
+\input{backmatter/lampiran}
+\sampulbelakang
+
+\end{document}

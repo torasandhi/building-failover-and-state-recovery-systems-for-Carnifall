@@ -1,0 +1,71 @@
+% =========================================================================
+% Gaya TikZ bertema putih murni (white background & white theme)
+% agar seragam dengan halaman buku cetak / DOCX dan diagram Markdown.
+% =========================================================================
+\usetikzlibrary{shapes.geometric,fit,backgrounds}
+
+\AtBeginEnvironment{figure}{%
+  \tikzset{
+    every picture/.style={
+      background rectangle/.style={fill=white},
+      show background rectangle
+    }
+  }%
+}
+
+\tikzset{
+  >=Latex,
+  wbox/.style={
+    rectangle,
+    draw=black!70,
+    fill=white,
+    line width=0.6pt,
+    align=center,
+    font=\footnotesize,
+    text=black,
+    inner sep=5pt,
+    minimum height=8mm
+  },
+  wdecision/.style={
+    diamond,
+    aspect=2.4,
+    draw=black!70,
+    fill=white,
+    line width=0.6pt,
+    align=center,
+    font=\footnotesize,
+    text=black,
+    inner sep=3pt
+  },
+  wcluster/.style={
+    rectangle,
+    draw=black!50,
+    dashed,
+    fill=white,
+    line width=0.55pt,
+    inner sep=7pt
+  },
+  warrow/.style={
+    -{Latex[length=2.2mm,width=1.6mm]},
+    draw=black!75,
+    line width=0.65pt
+  },
+  wbiarrow/.style={
+    {Latex[length=2.2mm,width=1.6mm]}-{Latex[length=2.2mm,width=1.6mm]},
+    draw=black!75,
+    line width=0.65pt
+  },
+  wdash/.style={
+    -{Latex[length=2.2mm,width=1.6mm]},
+    draw=black!65,
+    dashed,
+    line width=0.65pt
+  },
+  wlabel/.style={
+    fill=white,
+    font=\scriptsize,
+    text=black,
+    inner sep=1.5pt,
+    align=center
+  }
+}
